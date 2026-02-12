@@ -1,0 +1,7 @@
+Key Learnings:
+- Real-world datasets contain missing and inconsistent values
+- Median is safer than mean for skewed income data
+- Column standardization improves usability
+- IQR method is effective for outlier control
+- Feature engineering increases analysis value
+- Data cleaning is mandatory before modeling
